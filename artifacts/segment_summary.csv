@@ -1,0 +1,13 @@
+Platform,Topic,items,median_final_popularity,viral_rate
+Facebook,economy,200,54.000000,0.200000
+Facebook,microsoft,200,70.000000,0.205000
+Facebook,obama,200,82.500000,0.200000
+Facebook,palestine,200,61.000000,0.200000
+GooglePlus,economy,200,19.000000,0.205000
+GooglePlus,microsoft,200,25.000000,0.205000
+GooglePlus,obama,200,29.000000,0.205000
+GooglePlus,palestine,200,23.000000,0.200000
+LinkedIn,economy,200,26.500000,0.200000
+LinkedIn,microsoft,200,37.000000,0.200000
+LinkedIn,obama,200,42.000000,0.200000
+LinkedIn,palestine,200,33.000000,0.200000

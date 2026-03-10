@@ -1,0 +1,11 @@
+{
+  "examples": 2400,
+  "unique_articles": 800,
+  "viral_rate": 0.2017,
+  "cluster_silhouette": 0.5038,
+  "temporal_cutoff": "2016-04-14T11:56:18",
+  "best_model": "early_random_forest",
+  "best_window_minutes": 120,
+  "best_average_precision": 0.5949,
+  "best_roc_auc": 0.7755
+}
