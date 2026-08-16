@@ -1,4 +1,4 @@
-# TrendLens
+# TrendLens - Early Prediction of Content Virality
 
 **Can the first hour of attention tell us whether an online story will go viral — and do all viral stories grow in the same way?**
 
